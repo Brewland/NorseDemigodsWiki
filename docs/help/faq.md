@@ -281,6 +281,15 @@ crossbows, staffs, pickaxes, the Abyssal Harpoon, the Butcher knife and torches,
 
 <div class="nd-faq" markdown>
 
+### Does Infused Hard Antlers work with Fenrir's bare hands?
+
+No. Its attack speed bonus works only with melee weapons, never with bare hands, so it does not speed up Fenrir's
+claws. See [Infused Hard Antlers](../items/permanent-consumables.md#infused-hard-antlers).
+
+</div>
+
+<div class="nd-faq" markdown>
+
 ### Can I keep my weapon in hand when Brokkr throws a bomb?
 
 Server admins can set `[Ability Bomb] Hide Weapons` = `false`. See [Bomb](../abilities/bomb.md).
